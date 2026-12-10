@@ -1,0 +1,605 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_expense
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__active
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__active
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Aktivitas Pengecualian"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product3_1
+#: model:product.template,name:ssi_hr_expense.demo_product3_1_product_template
+msgid "Airline/Bus/Sea Ticket - (test)"
+msgstr "Tiket Pesawat/Bus/Kapal - (uji)"
+
+#. module: ssi_hr_expense
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Allowed"
+msgstr "Diizinkan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__allowed_product_ids
+msgid "Allowed Product"
+msgstr "Produk yang Diizinkan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__allowed_product_category_ids
+msgid "Allowed Product Category"
+msgstr "Kategori Produk yang Diizinkan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__allowed_product_usage_ids
+msgid "Allowed Product Usage"
+msgstr "Penggunaan Produk yang Diizinkan"
+
+#. module: ssi_hr_expense
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Analytic Account"
+msgstr "Akun Analitik"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__analytic_account_domain
+msgid "Analytic Account Domain"
+msgstr "Domain Akun Analitik"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__analytic_account_python_code
+msgid "Analytic Account Python Code"
+msgstr "Kode Python Akun Analitik"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__analytic_account_selection_method
+msgid "Analytic Account Selection Method"
+msgstr "Metode Pemilihan Akun Analitik"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__analytic_account_ids
+msgid "Analytic Accounts"
+msgstr "Akun Analitik"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__analytic_account_ids
+msgid ""
+"Analytic accounts allowed on documents using this expense type. Used only "
+"when 'Analytic Account Selection Method' is set to Manual."
+msgstr ""
+"Akun analitik yang diizinkan pada dokumen yang menggunakan jenis pengeluaran "
+"ini. Hanya digunakan jika 'Metode Pemilihan Akun Analitik' disetel ke Manual."
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__create_date
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__create_date
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_expense
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Default"
+msgstr "Bawaan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__default_product_usage_id
+msgid "Default Product Usage"
+msgstr "Penggunaan Produk Bawaan"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_6
+#: model:product.template,name:ssi_hr_expense.demo_product2_6_product_template
+msgid "Dental - (test)"
+msgstr "Gigi - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__display_name
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__display_name
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_1
+#: model:product.template,name:ssi_hr_expense.demo_product2_1_product_template
+msgid "Doctor - (test)"
+msgstr "Dokter - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields.selection,name:ssi_hr_expense.selection__hr_expense_type__analytic_account_selection_method__domain
+msgid "Domain"
+msgstr "Domain"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__analytic_account_domain
+msgid ""
+"Domain expression evaluated against account.analytic.account to resolve the "
+"analytic accounts allowed on documents using this expense type. Used only "
+"when 'Analytic Account Selection Method' is set to Domain."
+msgstr ""
+"Ekspresi domain yang dievaluasi terhadap account.analytic.account untuk "
+"menentukan akun analitik yang diizinkan pada dokumen yang menggunakan jenis "
+"pengeluaran ini. Hanya digunakan jika 'Metode Pemilihan Akun Analitik' "
+"disetel ke Domain."
+
+#. module: ssi_hr_expense
+#: model:hr.expense_type,name:ssi_hr_expense.demo_expense_type1
+msgid "Employee Benefit - (test)"
+msgstr "Tunjangan Karyawan - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.ui.menu,name:ssi_hr_expense.expense_menu
+#: model:ir.ui.menu,name:ssi_hr_expense.menu_hr_expense_configuration
+msgid "Expense"
+msgstr "Pengeluaran"
+
+#. module: ssi_hr_expense
+#: model:ir.model,name:ssi_hr_expense.model_hr_expense_type
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__name
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__type_id
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__type_id
+#: model:res.groups,name:ssi_hr_expense.hr_expense_type_group
+msgid "Expense Type"
+msgstr "Jenis Pengeluaran"
+
+#. module: ssi_hr_expense
+#: model:ir.model,name:ssi_hr_expense.model_hr_expense_type_product
+msgid "Expense Type Product"
+msgstr "Produk Jenis Pengeluaran"
+
+#. module: ssi_hr_expense
+#: model:ir.model,name:ssi_hr_expense.model_hr_expense_type_product_category
+msgid "Expense Type Product Category"
+msgstr "Kategori Produk Jenis Pengeluaran"
+
+#. module: ssi_hr_expense
+#: model:ir.actions.act_window,name:ssi_hr_expense.hr_expense_type_action
+msgid "Expense Types"
+msgstr "Jenis Pengeluaran"
+
+#. module: ssi_hr_expense
+#: model:ir.module.category,name:ssi_hr_expense.hr_expense_module_category
+#: model:ir.module.category,name:ssi_hr_expense.hr_expenses_data_ownership_module_category
+msgid "Expenses"
+msgstr "Pengeluaran"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product3_3
+#: model:product.template,name:ssi_hr_expense.demo_product3_3_product_template
+msgid "Hotel - (test)"
+msgstr "Hotel - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__analytic_account_selection_method
+msgid ""
+"How the analytic accounts allowed on documents using this expense type are "
+"resolved: Manual picks from 'Analytic Accounts' below, Domain filters "
+"account.analytic.account with the domain expression below, Python Code runs "
+"the Python snippet below and reads its 'result' variable."
+msgstr ""
+"Cara akun analitik yang diizinkan pada dokumen yang menggunakan jenis "
+"pengeluaran ini ditentukan: Manual memilih dari 'Akun Analitik' di bawah, "
+"Domain menyaring account.analytic.account dengan ekspresi domain di bawah, "
+"Kode Python menjalankan potongan kode Python di bawah dan membaca variabel "
+"'result'-nya."
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__id
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__id
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__message_needaction
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_5
+#: model:product.template,name:ssi_hr_expense.demo_product2_5_product_template
+msgid "Lab - (test)"
+msgstr "Laboratorium - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type____last_update
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product____last_update
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__write_date
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__write_date
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_4
+#: model:product.template,name:ssi_hr_expense.demo_product2_4_product_template
+msgid "Major Medical Procedure - (test)"
+msgstr "Tindakan Medis Besar - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields.selection,name:ssi_hr_expense.selection__hr_expense_type__analytic_account_selection_method__manual
+msgid "Manual"
+msgstr "Manual"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi "
+"diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product3_4
+#: model:product.template,name:ssi_hr_expense.demo_product3_4_product_template
+msgid "Meal - (test)"
+msgstr "Makan - (uji)"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_2
+#: model:product.template,name:ssi_hr_expense.demo_product2_2_product_template
+msgid "Medicine - (test)"
+msgstr "Obat - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_3
+#: model:product.template,name:ssi_hr_expense.demo_product2_3_product_template
+msgid "Minor Medical Procedure - (test)"
+msgstr "Tindakan Medis Kecil - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_expense
+#: model:hr.expense_type,name:ssi_hr_expense.demo_expense_type2
+msgid "Operation - (test)"
+msgstr "Operasi - (uji)"
+
+#. module: ssi_hr_expense
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Pricelist"
+msgstr "Daftar Harga"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__pricelist_domain
+msgid "Pricelist Domain"
+msgstr "Domain Daftar Harga"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__pricelist_python_code
+msgid "Pricelist Python Code"
+msgstr "Kode Python Daftar Harga"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__pricelist_selection_method
+msgid "Pricelist Selection Method"
+msgstr "Metode Pemilihan Daftar Harga"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__pricelist_ids
+msgid "Pricelists"
+msgstr "Daftar Harga"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__product_ids
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product__product_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Product"
+msgstr "Produk"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__product_category_ids
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type_product_category__categ_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Product Category"
+msgstr "Kategori Produk"
+
+#. module: ssi_hr_expense
+#: model_terms:ir.ui.view,arch_db:ssi_hr_expense.hr_expense_type_view_form
+msgid "Product Usage"
+msgstr "Penggunaan Produk"
+
+#. module: ssi_hr_expense
+#: model:hr.expense_type,name:ssi_hr_expense.demo_expense_type3
+msgid "Project - (test)"
+msgstr "Proyek - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields.selection,name:ssi_hr_expense.selection__hr_expense_type__analytic_account_selection_method__code
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__analytic_account_python_code
+msgid ""
+"Python snippet evaluated to resolve the analytic accounts allowed on "
+"documents using this expense type; must assign a list of account.analytic."
+"account ids to the 'result' variable. Used only when 'Analytic Account "
+"Selection Method' is set to Python Code."
+msgstr ""
+"Potongan kode Python yang dievaluasi untuk menentukan akun analitik yang "
+"diizinkan pada dokumen yang menggunakan jenis pengeluaran ini; harus mengisi "
+"variabel 'result' dengan daftar id account.analytic.account. Hanya digunakan "
+"jika 'Metode Pemilihan Akun Analitik' disetel ke Kode Python."
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product2_7
+#: model:product.template,name:ssi_hr_expense.demo_product2_7_product_template
+msgid "Spectacle - (test)"
+msgstr "Kacamata - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah lewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_hr_expense
+#: model:product.product,name:ssi_hr_expense.demo_product3_2
+#: model:product.template,name:ssi_hr_expense.demo_product3_2_product_template
+msgid "Taxi/Car Service - (test)"
+msgstr "Taksi/Layanan Mobil - (uji)"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_hr_expense
+#: model:ir.ui.menu,name:ssi_hr_expense.hr_expense_type_menu
+msgid "Types"
+msgstr "Jenis"
+
+#. module: ssi_hr_expense
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_1
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_2
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_3
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_4
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_5
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_6
+#: model:product.product,uom_name:ssi_hr_expense.demo_product2_7
+#: model:product.product,uom_name:ssi_hr_expense.demo_product3_1
+#: model:product.product,uom_name:ssi_hr_expense.demo_product3_2
+#: model:product.product,uom_name:ssi_hr_expense.demo_product3_3
+#: model:product.product,uom_name:ssi_hr_expense.demo_product3_4
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_1_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_2_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_3_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_4_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_5_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_6_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product2_7_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product3_1_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product3_2_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product3_3_product_template
+#: model:product.template,uom_name:ssi_hr_expense.demo_product3_4_product_template
+msgid "Units"
+msgstr "Satuan"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,field_description:ssi_hr_expense.field_hr_expense_type__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_expense
+#: model:ir.model.fields,help:ssi_hr_expense.field_hr_expense_type__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
