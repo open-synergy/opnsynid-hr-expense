@@ -1,0 +1,1415 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_employee_business_trip
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__account_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__account_id
+msgid "Account"
+msgstr "Akun"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Accounting"
+msgstr "Akuntansi"
+
+#. module: ssi_employee_business_trip
+#: model:base.automation,name:ssi_employee_business_trip.employee_business_trip_ready_2_done
+#: model:ir.actions.server,name:ssi_employee_business_trip.employee_business_trip_action_done
+msgid "Action Done"
+msgstr "Tindakan Selesai"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_needaction
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_employee_business_trip
+#: model:base.automation,name:ssi_employee_business_trip.employee_business_trip_ready_2_open
+#: model:ir.actions.server,name:ssi_employee_business_trip.employee_business_trip_action_open
+msgid "Action Open"
+msgstr "Tindakan Buka"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_state
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_analytic_account_ids
+msgid "Allowed Analytic Accounts"
+msgstr "Akun Analitik yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_currency_ids
+msgid "Allowed Currencies"
+msgstr "Mata Uang yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_destination_ids
+msgid "Allowed Destinations"
+msgstr "Tujuan yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_origin_ids
+msgid "Allowed Origins"
+msgstr "Asal yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_pricelist_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__allowed_pricelist_ids
+msgid "Allowed Pricelists"
+msgstr "Daftar Harga yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__allowed_product_ids
+msgid "Allowed Products"
+msgstr "Produk yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__allowed_uom_ids
+msgid "Allowed UoMs"
+msgstr "Satuan yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__allowed_usage_ids
+msgid "Allowed Usages"
+msgstr "Penggunaan yang Diizinkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__analytic_account_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__analytic_account_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__analytic_account_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Analytic Account"
+msgstr "Akun Analitik"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_domain
+msgid "Analytic Account Domain"
+msgstr "Domain Akun Analitik"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_python_code
+msgid "Analytic Account Python Code"
+msgstr "Kode Python Akun Analitik"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_selection_method
+msgid "Analytic Account Selection Method"
+msgstr "Metode Pemilihan Akun Analitik"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_ids
+msgid "Analytic Accounts"
+msgstr "Akun Analitik"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_ids
+msgid ""
+"Analytic accounts allowed on a business trip document of this type when "
+"Analytic Account Selection Method is Manual."
+msgstr ""
+"Akun analitik yang diizinkan pada dokumen perjalanan dinas dengan jenis ini "
+"ketika Metode Pemilihan Akun Analitik adalah Manual."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan menyetujui\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Setujui'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__base_amount
+msgid "Base Amount"
+msgstr "Jumlah Dasar"
+
+#. module: ssi_employee_business_trip
+#: model:ir.actions.act_window,name:ssi_employee_business_trip.employee_business_trip_type_action
+#: model:ir.ui.menu,name:ssi_employee_business_trip.employee_business_trip_type_menu
+msgid "Business Trip Types"
+msgstr "Jenis Perjalanan Dinas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.actions.act_window,name:ssi_employee_business_trip.employee_business_trip_action
+#: model:ir.ui.menu,name:ssi_employee_business_trip.employee_business_trip_menu
+msgid "Business Trips"
+msgstr "Perjalanan Dinas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Memasukkan Nomor Dokumen Manual"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__open_ok
+msgid "Can Start"
+msgstr "Dapat Memulai"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan pembatalan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Batal'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip__state__cancel
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__company_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__company_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__company_id
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__company_currency_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__company_currency_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__company_currency_id
+msgid "Company Currency"
+msgstr "Mata Uang Perusahaan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Seluruh Perusahaan Turunan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__company_id
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_per_diem__company_id
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_tax__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan pemilik dokumen\n"
+"\n"
+"* Terisi otomatis dengan perusahaan pengguna.\n"
+"  Perusahaan bawaan dapat diubah"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Compute Tax"
+msgstr "Hitung Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Konfirmasi'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__create_uid
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__create_uid
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__create_uid
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__create_date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__create_date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__create_date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__currency_ids
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Currencies"
+msgstr "Mata Uang"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Currencies & Pricelist"
+msgstr "Mata Uang & Daftar Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__currency_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__currency_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__currency_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Currency"
+msgstr "Mata Uang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__currency_domain
+msgid "Currency Domain"
+msgstr "Domain Mata Uang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__currency_python_code
+msgid "Currency Python Code"
+msgstr "Kode Python Mata Uang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__currency_selection_method
+msgid "Currency Selection Method"
+msgstr "Metode Pemilihan Mata Uang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__date_due
+msgid "Date Due"
+msgstr "Tanggal Jatuh Tempo"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__date_end
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__date_start
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__date
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Date Travel"
+msgstr "Tanggal Perjalanan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__department_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__name
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__name
+msgid "Description"
+msgstr "Deskripsi"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__destination_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Destination"
+msgstr "Tujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__destination_domain
+msgid "Destination Domain"
+msgstr "Domain Tujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__destination_python_code
+msgid "Destination Python Code"
+msgstr "Kode Python Tujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__destination_selection_method
+msgid "Destination Selection Method"
+msgstr "Metode Pemilihan Tujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__destination_ids
+msgid "Destinations"
+msgstr "Tujuan"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__display_name
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__display_name
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__display_name
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__analytic_account_selection_method__domain
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__currency_selection_method__domain
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__destination_selection_method__domain
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__origin_selection_method__domain
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__pricelist_selection_method__domain
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__product_selection_method__domain
+msgid "Domain"
+msgstr "Domain"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan selesai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Selesai'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model,name:ssi_employee_business_trip.model_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__employee_business_trip_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__employee_business_trip_id
+#: model:ir.module.category,name:ssi_employee_business_trip.employee_business_trip_data_ownership_module_category
+#: model:ir.module.category,name:ssi_employee_business_trip.employee_business_trip_workflow_module_category
+msgid "Employee Business Trip"
+msgstr "Perjalanan Dinas Karyawan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model,name:ssi_employee_business_trip.model_employee_business_trip_per_diem
+msgid "Employee Business Trip - Per Diem"
+msgstr "Perjalanan Dinas Karyawan - Uang Harian"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model,name:ssi_employee_business_trip.model_employee_business_trip_tax
+msgid "Employee Business Trip - Tax"
+msgstr "Perjalanan Dinas Karyawan - Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model,name:ssi_employee_business_trip.model_employee_business_trip_type
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_type_group
+msgid "Employee Business Trip Type"
+msgstr "Jenis Perjalanan Dinas Karyawan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__employee_partner_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__employee_partner_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__employee_partner_id
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_per_diem__employee_partner_id
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_tax__employee_partner_id
+msgid ""
+"Enter here the private address of the employee, not the one linked to your "
+"company."
+msgstr ""
+"Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan "
+"perusahaan Anda."
+
+#. module: ssi_employee_business_trip
+#: code:addons/ssi_employee_business_trip/models/employee_business_trip.py:0
+#, python-format
+msgid ""
+"Error evaluating conditions.\n"
+" %s"
+msgstr ""
+"Kesalahan saat mengevaluasi kondisi.\n"
+" %s"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__activity_type_icon
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau "
+"informasi tambahan terkait transaksi."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_selection_method
+msgid ""
+"How the analytic accounts allowed on a business trip document of this type "
+"are determined: a manual list, a search domain, or a Python code snippet."
+msgstr ""
+"Cara akun analitik yang diizinkan pada dokumen perjalanan dinas dengan jenis "
+"ini ditentukan: daftar manual, domain pencarian, atau potongan kode Python."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__activity_exception_icon
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__message_needaction
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__message_unread
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__message_needaction
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__message_has_error
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip__state__open
+msgid "In Progress"
+msgstr "Dalam Proses"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_is_follower
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Job"
+msgstr "Pekerjaan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__journal_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__journal_id
+msgid "Journal"
+msgstr "Jurnal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__account_move_line_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__move_line_id
+msgid "Journal Item"
+msgstr "Item Jurnal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip____last_update
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem____last_update
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax____last_update
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__write_uid
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__write_uid
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__write_uid
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__write_date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__write_date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__write_date
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__manager_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Manager"
+msgstr "Manajer"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__manual
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__analytic_account_selection_method__manual
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__currency_selection_method__manual
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__destination_selection_method__manual
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__origin_selection_method__manual
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__pricelist_selection_method__manual
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__product_selection_method__manual
+msgid "Manual"
+msgstr "Manual"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan pengisian nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengubah nomor dokumen"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data yang tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master yang tidak aktif tetap dapat dilihat\n"
+"* Nonaktifkan data master jika sudah tidak diperlukan,\n"
+"tetapi data master tersebut sudah digunakan pada transaksi"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengenal unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengenal unik\n"
+"* Klik tombol 'Buat Kode' untuk mengisi kode secara otomatis.\n"
+"  Templat urutan harus diatur untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_has_error
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__move_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__move_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__move_id
+msgid "Move"
+msgstr "Entri Jurnal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_summary
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_type_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__note
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__note
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__message_needaction_counter
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__message_has_error_counter
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__message_unread_counter
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__origin_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Origin"
+msgstr "Asal"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Origin & Destination"
+msgstr "Asal & Tujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__origin_domain
+msgid "Origin Domain"
+msgstr "Domain Asal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__origin_python_code
+msgid "Origin Python Code"
+msgstr "Kode Python Asal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__origin_selection_method
+msgid "Origin Selection Method"
+msgstr "Metode Pemilihan Asal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__origin_ids
+msgid "Origins"
+msgstr "Asal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra\n"
+"  tingkat perusahaan, bukan mitra milik pengguna penanggung jawab."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__payable_account_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__payable_account_id
+msgid "Payable Account"
+msgstr "Akun Utang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__payable_move_line_id
+msgid "Payable Move Line"
+msgstr "Baris Entri Utang"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__per_diem_ids
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Per Diem"
+msgstr "Uang Harian"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__price_subtotal
+msgid "Price Subtotal"
+msgstr "Subtotal Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__price_unit
+msgid "Price Unit"
+msgstr "Harga Satuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__pricelist_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__pricelist_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Pricelist"
+msgstr "Daftar Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__pricelist_domain
+msgid "Pricelist Domain"
+msgstr "Domain Daftar Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__pricelist_python_code
+msgid "Pricelist Python Code"
+msgstr "Kode Python Daftar Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__pricelist_selection_method
+msgid "Pricelist Selection Method"
+msgstr "Metode Pemilihan Daftar Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__pricelist_ids
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Pricelists"
+msgstr "Daftar Harga"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__product_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_type_view_form
+msgid "Product"
+msgstr "Produk"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__product_category_id
+msgid "Product Category"
+msgstr "Kategori Produk"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__product_domain
+msgid "Product Domain"
+msgstr "Domain Produk"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__product_python_code
+msgid "Product Python Code"
+msgstr "Kode Python Produk"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__product_selection_method
+msgid "Product Selection Method"
+msgstr "Metode Pemilihan Produk"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__product_ids
+msgid "Products"
+msgstr "Produk"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__analytic_account_selection_method__code
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__currency_selection_method__code
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__destination_selection_method__code
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__origin_selection_method__code
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__pricelist_selection_method__code
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip_type__product_selection_method__code
+msgid "Python Code"
+msgstr "Kode Python"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_python_code
+msgid ""
+"Python code that sets the result variable to a recordset of Analytic "
+"Account, evaluated when Analytic Account Selection Method is Python Code."
+msgstr ""
+"Kode Python yang mengisi variabel result dengan recordset Akun Analitik, "
+"dievaluasi ketika Metode Pemilihan Akun Analitik adalah Kode Python."
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Qty."
+msgstr "Kuantitas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__quantity
+msgid "Quantity"
+msgstr "Kuantitas"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__realized
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Realized"
+msgstr "Terealisasi"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__amount_realized
+msgid "Realized Amount"
+msgstr "Jumlah Terealisasi"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip__state__reject
+msgid "Reject"
+msgstr "Tolak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan menolak\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Tolak'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__rejected
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Residual"
+msgstr "Sisa"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__amount_residual
+msgid "Residual Amount"
+msgstr "Jumlah Sisa"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__activity_user_id
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang "
+"Persetujuan'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__analytic_account_domain
+msgid ""
+"Search domain evaluated against Analytic Account when Analytic Account "
+"Selection Method is Domain."
+msgstr ""
+"Domain pencarian yang dievaluasi terhadap Akun Analitik ketika Metode "
+"Pemilihan Akun Analitik adalah Domain."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_per_diem__product_category_id
+msgid "Select category for the current product"
+msgstr "Pilih kategori untuk produk saat ini"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__standard_price_subtotal
+msgid "Standard Price Subtotal"
+msgstr "Subtotal Harga Standar"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__standard_price_subtotal_diff
+msgid "Standard Price Subtotal Diff."
+msgstr "Selisih Subtotal Harga Standar"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__standard_price_unit
+msgid "Standard Price Unit"
+msgstr "Harga Satuan Standar"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__standard_price_unit_diff
+msgid "Standard Price Unit Diff."
+msgstr "Selisih Harga Satuan Standar"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__open_ok
+msgid ""
+"Start policy\n"
+"\n"
+"* If active user can see and execute 'Start' button"
+msgstr ""
+"Kebijakan memulai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai'"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__state
+msgid "Status"
+msgstr "Status"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__activity_state
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah terlewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__price_tax
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__tax_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Tax"
+msgstr "Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__amount_tax
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_tax__tax_amount
+msgid "Tax Amount"
+msgstr "Jumlah Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__tax_ids
+msgid "Tax(es)"
+msgstr "Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__tax_ids
+msgid "Taxes"
+msgstr "Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__price_total
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Total"
+msgstr "Total"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__amount_total
+msgid "Total Amount"
+msgstr "Jumlah Total"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Total Realized"
+msgstr "Total Terealisasi"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Total Residual"
+msgstr "Total Sisa"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Total Tax"
+msgstr "Total Pajak"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Total Untaxed"
+msgstr "Total Sebelum Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' agar nomor dibuat otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk mengisi nomor secara "
+"manual.\n"
+"  Pengisian nomor manual dapat dilakukan pada status 'Draf'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' "
+"yang dapat mengisi nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_form
+msgid "Trip Information"
+msgstr "Informasi Perjalanan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__type_id
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_search
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada rekaman."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_unread
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_employee_business_trip
+#: model_terms:ir.ui.view,arch_db:ssi_employee_business_trip.employee_business_trip_view_tree
+msgid "Untaxed"
+msgstr "Sebelum Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__amount_untaxed
+msgid "Untaxed Amount"
+msgstr "Jumlah Sebelum Pajak"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__uom_id
+msgid "UoM"
+msgstr "Satuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__uom_quantity
+msgid "UoM Quantity"
+msgstr "Kuantitas Satuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_per_diem__usage_id
+msgid "Usage"
+msgstr "Penggunaan"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pengguna pembuat dapat berbeda dengan pengguna penanggung jawab\n"
+"* Terisi otomatis dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab bawaan dapat diubah."
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab memeriksa dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan "
+"penyetuju"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_employee_business_trip
+#: model:res.groups,name:ssi_employee_business_trip.employee_business_trip_viewer_group
+msgid "Viewer"
+msgstr "Penampil"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields.selection,name:ssi_employee_business_trip.selection__employee_business_trip__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip__website_message_ids
+#: model:ir.model.fields,field_description:ssi_employee_business_trip.field_employee_business_trip_type__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__website_message_ids
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip_type__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_employee_business_trip
+#: model:ir.model.fields,help:ssi_employee_business_trip.field_employee_business_trip__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan oleh mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
