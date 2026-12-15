@@ -1,0 +1,1087 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_reimbursement
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__move_id
+msgid "# Move"
+msgstr "# Entri Jurnal"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__payable_move_line_id
+msgid "# Move Line Payable"
+msgstr "# Baris Entri Jurnal Utang"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__reimbursement_id
+msgid "# Reimbursement"
+msgstr "# Penggantian Biaya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__account_id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__account_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Account"
+msgstr "Akun"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Accounting"
+msgstr "Akuntansi"
+
+#. module: ssi_hr_reimbursement
+#: model:base.automation,name:ssi_hr_reimbursement.reimbursement_ready_2_done
+#: model:ir.actions.server,name:ssi_hr_reimbursement.reimbursement_action_done
+msgid "Action Done"
+msgstr "Tindakan Selesai"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_reimbursement
+#: model:base.automation,name:ssi_hr_reimbursement.reimbursement_ready_2_open
+#: model:ir.actions.server,name:ssi_hr_reimbursement.reimbursement_action_open
+msgid "Action Open"
+msgstr "Tindakan Buka"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_direct_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_analytic_account_ids
+msgid "Allowed Analytic Accounts"
+msgstr "Akun Analitik yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_bank_account_ids
+msgid "Allowed Bank Accounts"
+msgstr "Akun Bank yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_pricelist_ids
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__allowed_pricelist_ids
+msgid "Allowed Pricelists"
+msgstr "Daftar Harga yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_product_ids
+msgid "Allowed Product"
+msgstr "Produk yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_product_category_ids
+msgid "Allowed Product Category"
+msgstr "Kategori Produk yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__allowed_product_usage_ids
+msgid "Allowed Product Usage"
+msgstr "Penggunaan Produk yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__allowed_uom_ids
+msgid "Allowed UoMs"
+msgstr "Satuan yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__allowed_usage_ids
+msgid "Allowed Usages"
+msgstr "Penggunaan yang Diizinkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__amount_realized
+msgid "Amount Realized"
+msgstr "Jumlah Terealisasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__amount_residual
+msgid "Amount Residual"
+msgstr "Jumlah Sisa"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__amount_total
+msgid "Amount Total"
+msgstr "Jumlah Total"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__analytic_account_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Analytic Account"
+msgstr "Akun Analitik"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan menyetujui\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Setujui'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_tree
+msgid "Bank Account"
+msgstr "Akun Bank"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Memasukkan Nomor Dokumen Manual"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__open_ok
+msgid "Can Start"
+msgstr "Dapat Memulai"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan pembatalan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Batal'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields.selection,name:ssi_hr_reimbursement.selection__hr_reimbursement__state__cancel
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__company_id
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__company_currency_id
+msgid "Company Currency"
+msgstr "Mata Uang Perusahaan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Seluruh Perusahaan Turunan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan pemilik dokumen\n"
+"\n"
+"* Terisi otomatis dengan perusahaan pengguna.\n"
+"  Perusahaan bawaan dapat diubah"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Konfirmasi'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__create_date
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__currency_id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__currency_id
+msgid "Currency"
+msgstr "Mata Uang"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Customer Analytic Account"
+msgstr "Akun Analitik Pelanggan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__date_due
+msgid "Date Due"
+msgstr "Tanggal Jatuh Tempo"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__date_expense
+msgid "Date Expense"
+msgstr "Tanggal Pengeluaran"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__department_id
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__name
+msgid "Description"
+msgstr "Deskripsi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__line_ids
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Details"
+msgstr "Detail"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Diff."
+msgstr "Selisih"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_direct_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_account_move__display_name
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_expense_type__display_name
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__display_name
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields.selection,name:ssi_hr_reimbursement.selection__hr_reimbursement__state__done
+msgid "Done"
+msgstr "Selesai"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan selesai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Selesai'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields.selection,name:ssi_hr_reimbursement.selection__hr_reimbursement__state__draft
+msgid "Draft"
+msgstr "Draf"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__duration_id
+msgid "Duration"
+msgstr "Durasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__employee_id
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__employee_bank_account_id
+msgid "Employee Bank Account"
+msgstr "Akun Bank Karyawan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model,name:ssi_hr_reimbursement.model_hr_reimbursement
+msgid "Employee Reimbursement"
+msgstr "Penggantian Biaya Karyawan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model,name:ssi_hr_reimbursement.model_hr_reimbursement_line
+msgid "Employee Reimbursement Line"
+msgstr "Baris Penggantian Biaya Karyawan"
+
+#. module: ssi_hr_reimbursement
+#: code:addons/ssi_hr_reimbursement/models/hr_reimbursement.py:0
+#, python-format
+msgid "Employee reimbursement %s"
+msgstr "Penggantian biaya karyawan %s"
+
+#. module: ssi_hr_reimbursement
+#: code:addons/ssi_hr_reimbursement/models/hr_reimbursement_line.py:0
+#, python-format
+msgid "Employee reimbursement %s: %s"
+msgstr "Penggantian biaya karyawan %s: %s"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__employee_partner_id
+msgid ""
+"Enter here the private address of the employee, not the one linked to your "
+"company."
+msgstr ""
+"Masukkan di sini alamat pribadi karyawan, bukan alamat yang terhubung dengan perusahaan Anda."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model,name:ssi_hr_reimbursement.model_hr_expense_type
+msgid "Expense Type"
+msgstr "Jenis Pengeluaran"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome, mis. fa-tasks"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau informasi tambahan terkait transaksi."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_account_move__id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_expense_type__id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menandai aktivitas pengecualian."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__message_needaction
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields.selection,name:ssi_hr_reimbursement.selection__hr_reimbursement__state__open
+msgid "In Progress"
+msgstr "Dalam Proses"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__journal_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Journal"
+msgstr "Jurnal"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model,name:ssi_hr_reimbursement.model_account_move
+msgid "Journal Entry"
+msgstr "Entri Jurnal"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_account_move____last_update
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_expense_type____last_update
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement____last_update
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__last_payment_date
+msgid "Last Payment Date"
+msgstr "Tanggal Pembayaran Terakhir"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__write_date
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__manager_id
+msgid "Manager"
+msgstr "Manajer"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan pengisian nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengubah nomor dokumen"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_hr_reimbursement
+#: code:addons/ssi_hr_reimbursement/models/hr_reimbursement.py:0
+#, python-format
+msgid "No home address defined for employee"
+msgstr "Alamat rumah karyawan belum ditentukan"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Non-Reconciled"
+msgstr "Belum Direkonsiliasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__note
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Notes"
+msgstr "Catatan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah kesalahan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra\n"
+"  tingkat perusahaan, bukan mitra milik pengguna penanggung jawab."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__price_subtotal
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Price Subtotal"
+msgstr "Subtotal Harga"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__price_unit
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Price Unit"
+msgstr "Harga Satuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__pricelist_id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__pricelist_id
+msgid "Pricelist"
+msgstr "Daftar Harga"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__product_id
+msgid "Product"
+msgstr "Produk"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__product_category_id
+msgid "Product Category"
+msgstr "Kategori Produk"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__quantity
+msgid "Quantity"
+msgstr "Kuantitas"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_tree
+msgid "Realized"
+msgstr "Terealisasi"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_tree
+msgid "Recompute Realization"
+msgstr "Hitung Ulang Realisasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__reconciled
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Reconciled"
+msgstr "Direkonsiliasi"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_account_bank_statement_line__reimbursement_id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_account_move__reimbursement_id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_account_payment__reimbursement_id
+#: model:ir.module.category,name:ssi_hr_reimbursement.hr_reimbursement_data_ownership_module_category
+#: model:ir.module.category,name:ssi_hr_reimbursement.hr_reimbursement_workflow_module_category
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_expense_type_view_form
+msgid "Reimbursement"
+msgstr "Penggantian Biaya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_expense_type__reimbursement_account_id
+msgid "Reimbursement Account"
+msgstr "Akun Penggantian Biaya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_expense_type__reimbursement_journal_id
+msgid "Reimbursement Journal"
+msgstr "Jurnal Penggantian Biaya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.actions.act_window,name:ssi_hr_reimbursement.hr_reimbursement_action
+#: model:ir.ui.menu,name:ssi_hr_reimbursement.hr_reimbursement_menu
+msgid "Reimbursements"
+msgstr "Penggantian Biaya"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan menolak\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Tolak'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__rejected
+#: model:ir.model.fields.selection,name:ssi_hr_reimbursement.selection__hr_reimbursement__state__reject
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_tree
+msgid "Residual"
+msgstr "Sisa"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang Persetujuan'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai Ulang'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Sarndard"
+msgstr "Standar"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement_line__product_category_id
+msgid "Select category for the current product"
+msgstr "Pilih kategori untuk produk saat ini"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Standard"
+msgstr "Standar"
+
+#. module: ssi_hr_reimbursement
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_form
+msgid "Standard Price"
+msgstr "Harga Standar"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__standard_price_subtotal
+msgid "Standard Price Subtotal"
+msgstr "Subtotal Harga Standar"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__standard_price_subtotal_diff
+msgid "Standard Price Subtotal Diff."
+msgstr "Selisih Subtotal Harga Standar"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__standard_price_unit
+msgid "Standard Price Unit"
+msgstr "Harga Satuan Standar"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__standard_price_unit_diff
+msgid "Standard Price Unit Diff."
+msgstr "Selisih Harga Satuan Standar"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__open_ok
+msgid ""
+"Start policy\n"
+"\n"
+"* If active user can see and execute 'Start' button"
+msgstr ""
+"Kebijakan memulai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Mulai'"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__state_change_constrain_template_id
+msgid "State Change Constrain Template"
+msgstr "Templat Batasan Perubahan Status"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__status_check_ids
+msgid "Status Check"
+msgstr "Pengecekan Status"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__status_check_template_id
+msgid "Status Check Template"
+msgstr "Templat Pengecekan Status"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo sudah terlewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas mendatang."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__price_tax
+msgid "Tax"
+msgstr "Pajak"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__tax_ids
+msgid "Tax(es)"
+msgstr "Pajak"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__price_total
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_tree
+msgid "Total"
+msgstr "Total"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' agar nomor dibuat otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk mengisi nomor secara manual.\n"
+"  Pengisian nomor manual dapat dilakukan pada status 'Draf'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Memasukkan Nomor Dokumen Manual' yang dapat mengisi nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__type_id
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__type_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_reimbursement.hr_reimbursement_view_search
+msgid "Type"
+msgstr "Jenis"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada rekaman."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__uom_id
+msgid "UoM"
+msgstr "Satuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__uom_quantity
+msgid "UoM Quantity"
+msgstr "Kuantitas Satuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement_line__usage_id
+msgid "Usage"
+msgstr "Penggunaan"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pengguna pembuat dapat berbeda dengan pengguna penanggung jawab\n"
+"* Terisi otomatis dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab bawaan dapat diubah."
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab memeriksa dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_hr_reimbursement
+#: model:res.groups,name:ssi_hr_reimbursement.hr_reimbursement_viewer_group
+msgid "Viewer"
+msgstr "Penampil"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields.selection,name:ssi_hr_reimbursement.selection__hr_reimbursement__state__confirm
+msgid "Waiting for Approval"
+msgstr "Menunggu Persetujuan"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,field_description:ssi_hr_reimbursement.field_hr_reimbursement__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_reimbursement
+#: model:ir.model.fields,help:ssi_hr_reimbursement.field_hr_reimbursement__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan oleh mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
