@@ -44,7 +44,7 @@ addon | version | maintainers | summary
 [ssi_hr_reimbursement](ssi_hr_reimbursement/) | 14.0.3.4.1 |  | Employee Reimbursement
 [ssi_hr_reimbursement_documenso_signing](ssi_hr_reimbursement_documenso_signing/) | 14.0.1.0.2 |  | HR Reimbursement - Documenso Signing Integration
 [ssi_hr_reimbursement_operating_unit](ssi_hr_reimbursement_operating_unit/) | 14.0.1.3.1 |  | Employee Reimbursement + Operating Unit
-[ssi_hr_reimbursement_work_log](ssi_hr_reimbursement_work_log/) | 14.0.1.1.0 |  | Employee Reimbursement - Work Log Integration
+[ssi_hr_reimbursement_work_log](ssi_hr_reimbursement_work_log/) | 14.0.1.1.1 |  | Employee Reimbursement - Work Log Integration
 
 [//]: # (end addons)
 
