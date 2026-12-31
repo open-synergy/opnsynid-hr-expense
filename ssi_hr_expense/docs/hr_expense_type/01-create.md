@@ -12,6 +12,8 @@
 - **Config:** An active `sequence.template` for `hr.expense_type` is required for the
   **Generate Code** button to succeed; without it, generating raises an error and the
   **Code** field must be filled in manually instead.
+- **Data:** The product category to allow already exists.
+- **Data:** The product to allow already exists.
 - **Access:** User is in group `Expense Type`.
 
 ## Flow
@@ -30,12 +32,21 @@
      filter analytic accounts, shown only when **Selection Method** is **Domain**.
      **Python Code**: Enter the code used to compute the allowed analytic accounts,
      shown only when **Selection Method** is **Python Code**.
-   - **Product Category** tab: Optionally add the product categories employees are
-     allowed to submit expenses against. Click **Add a line**, then select a **Product
-     Category**. Repeat as many times as needed. Leave empty to allow all categories.
-   - **Product** tab: Optionally add the products employees are allowed to submit
-     expenses against. Click **Add a line**, then select a **Product**. Repeat as many
-     times as needed. Leave empty to allow all products.
+4. Open the **Product Category** tab to add the product categories employees are allowed
+   to submit expenses against. Repeat the following steps as many times as needed, or
+   add nothing to allow all categories:
+   - Click **Add a line**.
+   - Fill in the line with:
+     - **Product Category** _(required)_: Select the allowed product category.
+     - **Active**: Leave it switched on so the line is applied.
+5. Open the **Product** tab to add the products employees are allowed to submit expenses
+   against. Repeat the following steps as many times as needed, or add nothing to allow
+   all products:
+   - Click **Add a line**.
+   - Fill in the line with:
+     - **Product** _(required)_: Select the allowed product.
+     - **Active**: Leave it switched on so the line is applied.
+6. Fill in the remaining tabs:
    - **Product Usage** tab — **Allowed**: Optionally select the product usage types
      employees may use for this expense type. **Default**: Select the default product
      usage type, taken from **Allowed**.
@@ -45,8 +56,8 @@
      the domain used to filter pricelists, shown only when **Selection Method** is
      **Domain**. **Python Code**: Enter the code used to compute the allowed pricelists,
      shown only when **Selection Method** is **Python Code**.
-4. Click **Save**.
-5. On the header, click **Generate Code** to assign a code automatically from the
+7. Click **Save**.
+8. On the header, click **Generate Code** to assign a code automatically from the
    configured `sequence.template`, if the **Code** field was left as **/**. You may also
    type the code directly at step 3 instead. Skipping this leaves the code as **/**
    until it is generated or entered manually. The **Types** list header also provides a
