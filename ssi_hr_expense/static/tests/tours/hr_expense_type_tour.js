@@ -106,7 +106,81 @@ odoo.define("ssi_hr_expense.hr_expense_type_tour", function (require) {
                 },
             },
 
-            // ── Flow 4 — Click Save
+            // ── Flow 4 — Product Category tab: add one line
+            {
+                content: "Open the Product Category tab",
+                trigger: ".o_notebook .nav-link:contains(Product Category)",
+                extra_trigger: ".o_form_view.o_form_editable",
+            },
+            {
+                content: "Add a Product Category line",
+                trigger:
+                    ".o_field_widget[name='product_category_ids'] .o_field_x2many_list_row_add a",
+            },
+            {
+                content: "Type the Product Category of the line",
+                trigger:
+                    ".o_field_widget[name='product_category_ids'] .o_selected_row .o_field_widget[name='categ_id'] input",
+                run: "text TOUR-EXPENSE-CATEG",
+            },
+            {
+                content: "Select the Product Category of the line",
+                trigger:
+                    ".ui-autocomplete:visible .ui-menu-item a:contains(TOUR-EXPENSE-CATEG)",
+            },
+
+            // ── Flow 5 — Product tab: add one line
+            {
+                content: "Open the Product tab",
+                trigger:
+                    ".o_notebook .nav-link:contains(Product):not(:contains(Category)):not(:contains(Usage))",
+                extra_trigger: ".o_form_view.o_form_editable",
+            },
+            {
+                content: "Add a Product line",
+                trigger:
+                    ".o_field_widget[name='product_ids'] .o_field_x2many_list_row_add a",
+            },
+            {
+                content: "Type the Product of the line",
+                trigger:
+                    ".o_field_widget[name='product_ids'] .o_selected_row .o_field_widget[name='product_id'] input",
+                run: "text TOUR-EXPENSE-PRODUCT",
+            },
+            {
+                content: "Select the Product of the line",
+                trigger:
+                    ".ui-autocomplete:visible .ui-menu-item a:contains(TOUR-EXPENSE-PRODUCT)",
+            },
+
+            // ── Flow 6 — Remaining tabs: Product Usage and Pricelist
+            // fields are optional; only verify they are reachable.
+            {
+                content: "Open the Product Usage tab",
+                trigger: ".o_notebook .nav-link:contains(Product Usage)",
+                extra_trigger: ".o_form_view.o_form_editable",
+            },
+            {
+                content: "Allowed product usage field is visible",
+                trigger: ".o_field_widget[name='allowed_product_usage_ids']",
+                run: function () {
+                    // Assertion only.
+                },
+            },
+            {
+                content: "Open the Pricelist tab",
+                trigger: ".o_notebook .nav-link:contains(Pricelist)",
+                extra_trigger: ".o_form_view.o_form_editable",
+            },
+            {
+                content: "Pricelist selection method field is visible",
+                trigger: ".o_field_widget[name='pricelist_selection_method']",
+                run: function () {
+                    // Assertion only.
+                },
+            },
+
+            // ── Flow 7 — Click Save
             {
                 content: "Save the record",
                 trigger: ".o_form_button_save",
@@ -119,7 +193,7 @@ odoo.define("ssi_hr_expense.hr_expense_type_tour", function (require) {
                 },
             },
 
-            // ── Flow 5 — Click Generate Code (inline action)
+            // ── Flow 8 — Click Generate Code (inline action)
             {
                 content: "Click the Generate Code button",
                 trigger: "button[name='action_generate_code']",
@@ -132,6 +206,34 @@ odoo.define("ssi_hr_expense.hr_expense_type_tour", function (require) {
                 // itself is not asserted; that is unit-test territory.
                 content: "Code is generated automatically",
                 trigger: ".o_field_widget[name='code']:not(:contains(/))",
+                run: function () {
+                    // Assertion only.
+                },
+            },
+
+            // ── Post-Condition — The saved record keeps both lines
+            {
+                content: "Reopen the Product Category tab",
+                trigger: ".o_notebook .nav-link:contains(Product Category)",
+                extra_trigger: ".o_form_view.o_form_readonly",
+            },
+            {
+                content: "Saved product category line is listed",
+                trigger:
+                    ".o_field_widget[name='product_category_ids'] .o_data_row:contains(TOUR-EXPENSE-CATEG)",
+                run: function () {
+                    // Assertion only.
+                },
+            },
+            {
+                content: "Reopen the Product tab",
+                trigger:
+                    ".o_notebook .nav-link:contains(Product):not(:contains(Category)):not(:contains(Usage))",
+            },
+            {
+                content: "Saved product line is listed",
+                trigger:
+                    ".o_field_widget[name='product_ids'] .o_data_row:contains(TOUR-EXPENSE-PRODUCT)",
                 run: function () {
                     // Assertion only.
                 },

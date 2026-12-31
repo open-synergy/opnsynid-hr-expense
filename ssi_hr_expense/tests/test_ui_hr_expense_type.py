@@ -21,6 +21,8 @@ class TestUiHrExpenseType(HttpSavepointCase):
         * The **Generate Code** inline action requires an active
           ``sequence.template`` for ``hr.expense_type``; without one
           it raises an error instead of assigning a code.
+        * The create tour adds one product category line and one
+          product line, so both targets must exist beforehand.
         * The edit, delete, deactivate, and activate tours each need a
           pre-existing record to open, so one fixture is created per
           tour instead of relying on ``test_create``'s own record.
@@ -59,6 +61,8 @@ class TestUiHrExpenseType(HttpSavepointCase):
                 "sequence_id": sequence.id,
             }
         )
+        cls.env["product.category"].create({"name": "TOUR-EXPENSE-CATEG"})
+        cls.env["product.product"].create({"name": "TOUR-EXPENSE-PRODUCT"})
         cls.env["hr.expense_type"].create(
             {"name": "TOUR-EDIT-EXPENSE-TYPE", "code": "/"}
         )
