@@ -513,20 +513,8 @@ odoo.define("ssi_hr_expense_account.employee_expense_account_type_tour", functio
                 },
             },
 
-            // Flow 5 (IK text) -- "Click OK to confirm." Verified against
-            // Odoo 14.0 core (web/static/src/js/views/list/
-            // list_controller.js `_getActionMenuItems`): only "Archive"
-            // wraps its callback in `Dialog.confirm(...)`; "Unarchive"
-            // calls `_toggleArchiveState(false)` directly with no
-            // confirmation dialog. There is therefore no dialog step to
-            // add here -- this is a known inaccuracy in the IK text
-            // (docs/employee_expense_account_type/05-activate.md step 5),
-            // the same pattern already documented in
-            // ssi_employee_business_trip's employee_business_trip_type_tour.js,
-            // ssi_customer_invoice's customer_invoice_type_tour.js, and
-            // ssi_vendor_bill's vendor_bill_type_tour.js. Out of scope for
-            // this tour-pairing change (issue
-            // open-synergy/opnsynid-hr-expense#194).
+            // Odoo 14.0 runs Unarchive without a confirmation dialog, so the IK
+            // Flow ends at step 4.
 
             // Post-Condition — The record is restored and appears again
             // in the default (active) list view.
