@@ -221,14 +221,16 @@ class EmployeeExpenseAccount(models.Model):
                 ]
             )
             if check:
-                error_message = _(
-                    """
-                    Employee: %s
-                    Type: %s
-                    Problem: Date start and date end can't overlap
-                    Solution: Change date start and date end
-                    """
-                    % (record.employee_id.name, record.type_id.name)
+                error_message = (
+                    _(
+                        """
+Context: Create or update an employee expense account
+Database ID: %s
+Problem: Date start and date end overlap an open expense account (employee: %s, type: %s)
+Solution: Change date start and date end
+"""
+                    )
+                    % (record.id, record.employee_id.name, record.type_id.name)
                 )
                 raise UserError(error_message)
 
@@ -241,8 +243,18 @@ class EmployeeExpenseAccount(models.Model):
         """
         for record in self.sudo():
             if record.amount_limit <= 0:
-                strWarning = _("Amount Limit must be greater than '0'")
-                raise UserError(strWarning)
+                error_message = (
+                    _(
+                        """
+Context: Create or update an employee expense account
+Database ID: %s
+Problem: Amount Limit must be greater than 0
+Solution: Set a positive Amount Limit
+"""
+                    )
+                    % (record.id,)
+                )
+                raise UserError(error_message)
 
     @ssi_decorator.insert_on_form_view()
     def _insert_form_element(self, view_arch):
