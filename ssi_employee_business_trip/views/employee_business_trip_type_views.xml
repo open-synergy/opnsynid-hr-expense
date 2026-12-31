@@ -49,6 +49,7 @@
                             <field name="product_selection_method" />
                             <field
                                 name="product_ids"
+                                widget="many2many_tags"
                                 attrs="{'invisible':[('product_selection_method','!=','manual')]}"
                             />
                             <field
@@ -60,6 +61,7 @@
                             <field
                                 name="product_python_code"
                                 widget="ace"
+                                options="{'mode': 'python'}"
                                 attrs="{'invisible':[('product_selection_method','!=','code')]}"
                             />
                         </group>
@@ -74,6 +76,7 @@
                             <field name="currency_selection_method" />
                             <field
                                 name="currency_ids"
+                                widget="many2many_tags"
                                 attrs="{'invisible':[('currency_selection_method','!=','manual')]}"
                             />
                             <field
@@ -85,6 +88,7 @@
                             <field
                                 name="currency_python_code"
                                 widget="ace"
+                                options="{'mode': 'python'}"
                                 attrs="{'invisible':[('currency_selection_method','!=','code')]}"
                             />
                         </group>
@@ -97,6 +101,7 @@
                             <field name="pricelist_selection_method" />
                             <field
                                 name="pricelist_ids"
+                                widget="many2many_tags"
                                 attrs="{'invisible':[('pricelist_selection_method','!=','manual')]}"
                             />
                             <field
@@ -108,6 +113,7 @@
                             <field
                                 name="pricelist_python_code"
                                 widget="ace"
+                                options="{'mode': 'python'}"
                                 attrs="{'invisible':[('pricelist_selection_method','!=','code')]}"
                             />
                         </group>
@@ -117,6 +123,7 @@
                             <field name="origin_selection_method" />
                             <field
                                 name="origin_ids"
+                                widget="many2many_tags"
                                 attrs="{'invisible':[('origin_selection_method','!=','manual')]}"
                             />
                             <field
@@ -128,6 +135,7 @@
                             <field
                                 name="origin_python_code"
                                 widget="ace"
+                                options="{'mode': 'python'}"
                                 attrs="{'invisible':[('origin_selection_method','!=','code')]}"
                             />
                         </group>
@@ -135,6 +143,7 @@
                             <field name="destination_selection_method" />
                             <field
                                 name="destination_ids"
+                                widget="many2many_tags"
                                 attrs="{'invisible':[('destination_selection_method','!=','manual')]}"
                             />
                             <field
@@ -146,6 +155,7 @@
                             <field
                                 name="destination_python_code"
                                 widget="ace"
+                                options="{'mode': 'python'}"
                                 attrs="{'invisible':[('destination_selection_method','!=','code')]}"
                             />
                         </group>
@@ -166,6 +176,7 @@
                             <field name="analytic_account_selection_method" />
                             <field
                                 name="analytic_account_ids"
+                                widget="many2many_tags"
                                 attrs="{'invisible':[('analytic_account_selection_method','!=','manual')]}"
                             />
                             <field
@@ -177,6 +188,7 @@
                             <field
                                 name="analytic_account_python_code"
                                 widget="ace"
+                                options="{'mode': 'python'}"
                                 attrs="{'invisible':[('analytic_account_selection_method','!=','code')]}"
                             />
                         </group>
