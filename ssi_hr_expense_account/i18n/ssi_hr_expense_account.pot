@@ -18,11 +18,21 @@ msgstr ""
 #, python-format
 msgid ""
 "\n"
-"                    Employee: %s\n"
-"                    Type: %s\n"
-"                    Problem: Date start and date end can't overlap\n"
-"                    Solution: Change date start and date end\n"
-"                    "
+"Context: Create or update an employee expense account\n"
+"Database ID: %s\n"
+"Problem: Amount Limit must be greater than 0\n"
+"Solution: Set a positive Amount Limit\n"
+msgstr ""
+
+#. module: ssi_hr_expense_account
+#: code:addons/ssi_hr_expense_account/models/employee_expense_account.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create or update an employee expense account\n"
+"Database ID: %s\n"
+"Problem: Date start and date end overlap an open expense account (employee: %s, type: %s)\n"
+"Solution: Change date start and date end\n"
 msgstr ""
 
 #. module: ssi_hr_expense_account
@@ -115,12 +125,6 @@ msgstr ""
 #. module: ssi_hr_expense_account
 #: model_terms:ir.ui.view,arch_db:ssi_hr_expense_account.employee_expense_account_view_form
 msgid "Amount"
-msgstr ""
-
-#. module: ssi_hr_expense_account
-#: code:addons/ssi_hr_expense_account/models/employee_expense_account.py:0
-#, python-format
-msgid "Amount Limit must be greater than '0'"
 msgstr ""
 
 #. module: ssi_hr_expense_account
