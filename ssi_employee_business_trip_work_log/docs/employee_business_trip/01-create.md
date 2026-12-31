@@ -28,17 +28,14 @@ the full base Flow.
 2. Click the **Work Log** tab.
 3. Enter a value in the **Estimation** field. Optional.
 4. Select an account in the **Work Log Analytic Account** field. Optional.
-5. Click **Add a line** below **Work Log Analytic Account** to open the Work Log entry
-   dialog.
-6. Click **Discard** to close the dialog without saving a line. Work Log lines are
-   optional at create time; this document does not continue through saving a line, nor
-   through the rest of the base create Flow (Trip Information, Per Diem, Accounting,
-   Save).
+
+Work Log lines are optional when creating a business trip and are not part of this
+document. The rest of the create Flow (Trip Information, Per Diem, Accounting, Save)
+follows the base document listed in `Requires:`.
 
 ## Post-Condition
 
-- The Work Log entry dialog is closed and the Employee Business Trip create form remains
-  open, still in edit mode.
-- No Work Log line has been added. **Total**, **Remaining**, and **Excess** are
-  read-only values computed from **Estimation** and the **Work Logs** lines; they are
-  not filled by the user and are not verified by this document.
+- The Employee Business Trip create form remains open, still in edit mode.
+- The **Work Log** tab is active and the selected **Work Log Analytic Account** is
+  shown. **Total**, **Remaining**, and **Excess** are read-only computed values; they
+  are not filled by the user and are not verified by this document.

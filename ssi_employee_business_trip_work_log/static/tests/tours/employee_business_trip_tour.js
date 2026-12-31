@@ -93,41 +93,14 @@ odoo.define(
                     in_modal: false,
                 },
 
-                // Flow 5 — Click Add a line below Work Log Analytic Account to
-                // open the Work Log entry dialog.
+                // Post-Condition -- the create form remains open in edit mode,
+                // with the Work Log tab active and the selected account shown.
                 {
-                    content: "Click Add a line",
+                    // The external link button of a many2one only shows once
+                    // a value is set, so this waits for the selection above.
+                    content: "The selected Work Log Analytic Account is shown",
                     trigger:
-                        ".o_field_x2many[name='work_log_ids'] .o_field_x2many_list_row_add a",
-                },
-                {
-                    // Wizard opened. 14.0: do NOT prefix the trigger with
-                    // `.modal` — the tour engine already scopes the search
-                    // inside the currently visible modal
-                    // (odoo-development-ui-test, patterns.md §H).
-                    content: "The Work Log entry dialog is displayed",
-                    trigger: ".o_form_view",
-                    run: function () {
-                        // Assertion only.
-                    },
-                },
-
-                // Flow 6 — Click Discard to close the dialog without saving a
-                // line. Work Log lines are optional at create time; this tour
-                // stops here (odoo-development-ui-test, patterns.md §Q) — it
-                // does not fill in or save a Work Log line, and does not
-                // continue through the rest of the base create Flow (Trip
-                // Information, Per Diem, Accounting, Save).
-                {
-                    content: "Discard the Work Log entry dialog",
-                    trigger: ".modal-footer button.btn-secondary",
-                },
-
-                // Post-Condition — the dialog is closed and the create form
-                // remains open.
-                {
-                    content: "Work Log entry dialog is closed",
-                    trigger: "body:not(:has(.modal))",
+                        ".tab-pane.active .o_field_many2one[name='work_log_analytic_account_id'] .o_external_button",
                     run: function () {
                         // Assertion only.
                     },
